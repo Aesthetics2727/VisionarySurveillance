@@ -1,0 +1,16 @@
+{
+  "name": "visionary-surveillance-website",
+  "version": "1.0.0",
+  "description": "Professional website for Visionary Surveillance business",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000",
+    "dev": "live-server --port=3000 --open"
+  },
+  "keywords": ["surveillance", "security", "website"],
+  "author": "Visionary Surveillance",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
